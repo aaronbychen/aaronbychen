@@ -13,8 +13,8 @@ SDE Intern at **Amazon** (Weblab A/B Testing Platform), SWE Intern at **Portal**
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**ac-rpc**](https://github.com/aaronbychen/ac-rpc) | RPC framework with async I/O, etcd-based service discovery and failover, plus a Spring Boot starter | Java, Vert.x, etcd, Spring Boot |
 | [**framesift**](https://github.com/aaronbychen/framesift) | On-device natural-language video search, built for the Meta/8VC Llama Stack Challenge (finalist) | Llama-Vision, LlamaIndex, OpenCV, FastAPI |
+| [**ac-rpc**](https://github.com/aaronbychen/ac-rpc) | RPC framework with async I/O, etcd-based service discovery and failover, plus a Spring Boot starter | Java, Vert.x, etcd, Spring Boot |
 | [**rec-engine**](https://github.com/aaronbychen/rec-engine) | Two-stage e-commerce recommender: Two-Tower recall, XGBoost ranking, feature store, Kubernetes deploy | PyTorch, TorchServe, Faiss, Feast, Spark |
 | [**moe-caption-specialization**](https://github.com/aaronbychen/moe-caption-specialization) | Do Switch Transformer experts specialize linguistically? Routing features vs. a T5 + K-Means baseline | PyTorch, spaCy, scikit-learn |
 | [**ac-dpo**](https://github.com/aaronbychen/ac-dpo) | Curriculum DPO with dynamic LoRA rank expansion: easy preference pairs train at r=8, hard pairs expand to r=64 | PyTorch, PEFT/LoRA, DPO |
